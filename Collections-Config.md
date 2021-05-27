@@ -8,5 +8,5 @@ Each collection will have a few basic fields:
 
 There are a few more complex fields, such as `Options`, `Filter`, and `Fields`. Yes, I know, having a field named `Fields` might get confusing. 
 
-The `Fields` fields consist of key-value pairs, where the key is the name of a `fieldtype`, and the value is either the key in correlation to the database collection or an object with more advanced properties.  
+The `Fields` field consists of key-value pairs, where the key is the name of a [`fieldtype`](fieldtypes), and the value is either the key in correlation to the database collection or an object with more advanced properties.  
 
