@@ -17,5 +17,52 @@ to
 
 additional formatting options specified in the collections `Options` field will also be applied. For instance, 
 
+```json
+{
+	"DB": "Leaks",
+	"COLL": "ExampleCollection",
+	"Description": "This is an example",
+	"Options":
+	{
+		"upper": true,
+		"space_to_underscore": true
+	},
+	"Fields":
+	{
+		"firstname": "fname",
+		"lastname": "lname",
+		"phone": {"key": "mobile", "formatphone": "(xxx) xxx-xxxx"}
+	}
+}
+```
+would convert itself to
+
+```json
+{
+	"DB": "Leaks",
+	"COLL": "ExampleCollection",
+	"Description": "This is an example",
+	"Options":
+	{
+		"upper": true,
+		"space_to_underscore": true
+	},
+	"Fields":
+	{
+		"firstname": {"key": "fname", "upper": true, "space_to_underscore": true},
+		"lastname": {"key": "lname", "upper": true, "space_to_underscore": true},
+		"phone": {"key": "mobile", "formatphone": "(xxx) xxx-xxxx", "upper": true, "space_to_underscore": true}
+	}
+}
+```
+This will cause the query for *this* particular collection to convert any spaces to underscores, and to set everything to uppercase. So if we we're doing a query with something like
+```--firstname "Some John" --lastname "Doe"```
+the query would become
+```
+{fname: "SOME_JOHN", lname: "DOE"}
+```
+
+Notice how "Some John" changed to "SOME_JOHN", because we set `upper` and `space_to_underscore` to `true`. 
 
 
+There are additional filters that let you customize how fields are formatted. More on that [here](/Options)
