@@ -65,4 +65,4 @@ the query would become
 Notice how "Some John" changed to "SOME_JOHN", because we set `upper` and `space_to_underscore` to `true`. 
 
 
-There are additional filters that let you customize how fields are formatted. More on that [here](/Options)
+There are additional filters that let you customize how fields are formatted. More on that [here](Options)
