@@ -10,4 +10,4 @@ There are a few more complex fields, such as `Options`, `Filter`, and `Fields`. 
 
 The `Fields` field consists of key-value pairs, where the key is the name of a [`fieldtype`](fieldtypes), and the value is either the key in correlation to the database collection or an object with more advanced properties.  
 
-Read more on fields [here](fields)
+Read more on fields [here](field)
