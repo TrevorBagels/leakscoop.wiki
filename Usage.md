@@ -19,3 +19,8 @@ For an address lookup, just provide the address, surrounded by quotes. Zipcode, 
 
 For an email lookup, just provide the email with the `--email` argument.
 
+
+
+## Other arguments
+You can provide a `--limit` to set the number of results per query that are returned. (default is `2`)
+
