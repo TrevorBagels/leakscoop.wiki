@@ -11,7 +11,7 @@ Example:
 
 ```python3 -m dev --firstname john --lastname doe```
 
-For a phone lookup, provide the phone number in the `+xx xxx xxx xxxx` format. The argument for this is `--phone`. (just enter the phone number surrounded by quotes to avoid the spaces causing problems)
+For a phone lookup, provide the phone number in the `+xx xxx-xxx-xxxx` format. The argument for this is `--phone`. (just enter the phone number surrounded by quotes to avoid the spaces causing problems)
 
 For a plate lookup, provide the plate number with the `--VRN` argument.
 
